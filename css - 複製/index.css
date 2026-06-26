@@ -1,0 +1,405 @@
+/* ===========================
+   羽煞車業 Official Website
+   index.css
+=========================== */
+
+:root{
+    --primary:#1f3b34;
+    --secondary:#5d6768;
+    --light:#f5f5f5;
+    --dark:#222;
+    --white:#fff;
+    --accent:#df9cca;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Noto Sans TC",sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+    background:rgba(24,40,36,.95);
+    backdrop-filter:blur(8px);
+}
+
+.navbar-brand{
+    color:white;
+    font-weight:700;
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+.navbar-brand:hover{
+    color:white;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:20px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:var(--accent)!important;
+}
+
+/* Hero */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(120deg,#1f3b34,#596566);
+    color:white;
+}
+
+.hero h1{
+    font-size:58px;
+    font-weight:800;
+}
+
+.hero p{
+    margin-top:25px;
+    font-size:20px;
+    line-height:1.8;
+    color:#eee;
+}
+
+.hero img{
+    width:100%;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+.btn-main{
+    margin-top:35px;
+    background:var(--accent);
+    color:white;
+    border:none;
+    padding:14px 35px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-main:hover{
+    transform:translateY(-3px);
+    background:#b8932b;
+}
+
+/* section */
+
+section{
+    padding:90px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.title h2{
+    font-weight:800;
+    color:var(--primary);
+}
+
+.title p{
+    color:#777;
+}
+
+/* card */
+
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.35s;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:25px;
+}
+
+.card-title{
+    font-weight:bold;
+}
+
+.card-text{
+    color:#666;
+}
+
+/* feature */
+
+.feature{
+    text-align:center;
+    background:white;
+    padding:40px 30px;
+    border-radius:20px;
+    transition:.3s;
+    height:100%;
+}
+
+.feature:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.feature i{
+    font-size:55px;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.feature h4{
+    font-weight:bold;
+}
+
+/* banner */
+
+.banner{
+    background:url("../images/banner.jpg") center center;
+    background-size:cover;
+    padding:120px 0;
+    position:relative;
+}
+
+.banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.banner .container{
+    position:relative;
+    z-index:2;
+    color:white;
+    text-align:center;
+}
+
+.banner h2{
+    font-size:50px;
+    font-weight:800;
+}
+
+.banner p{
+    margin-top:20px;
+    font-size:20px;
+}
+
+/* footer */
+
+footer{
+    background:#1b2524;
+    color:#ddd;
+    padding:50px 0;
+}
+
+footer h5{
+    color:white;
+    margin-bottom:20px;
+}
+
+footer p{
+    color:#bbb;
+    margin-bottom:10px;
+}
+
+footer a{
+    color:#bbb;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:white;
+}
+
+.copy{
+    border-top:1px solid rgba(255,255,255,.1);
+    margin-top:30px;
+    padding-top:20px;
+    text-align:center;
+    color:#888;
+}
+
+/* about */
+
+.about-img{
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.about-text h2{
+    color:var(--primary);
+    font-weight:800;
+}
+
+.about-text p{
+    line-height:2;
+    color:#555;
+}
+
+/* modal */
+
+.modal-header{
+    background:var(--primary);
+    color:white;
+}
+
+.modal-title{
+    font-weight:bold;
+}
+
+.modal-body img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+/* button */
+
+.btn-success{
+    background:var(--primary);
+    border:none;
+}
+
+.btn-success:hover{
+    background:#30584e;
+}
+
+/* responsive */
+
+@media(max-width:991px){
+
+.hero{
+text-align:center;
+padding-top:80px;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.hero img{
+margin-top:40px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:34px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+.title h2{
+font-size:32px;
+}
+
+.banner h2{
+font-size:34px;
+}
+
+}
+/* ===========================
+   Card Hover
+=========================== */
+
+.product-card{
+    transition: .35s ease;
+    overflow: hidden;
+    border: none;
+}
+
+.product-card img{
+    transition: .45s ease;
+}
+
+.product-card:hover{
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 40px rgba(0,0,0,.25);
+
+}
+
+.product-card:hover img{
+
+    transform: scale(1.08);
+
+}
+
+.service-card{
+
+    transition: .35s;
+
+}
+
+.service-card:hover{
+
+    transform: translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+/* ================================================= */
+/* <!-- ★修改 --> product.html 車款介紹文字改藏藍色 */
+/* ================================================= */
+
+
+
+/* 卡片車名 */
+.card-body h4{
+    color:#0B3A66;
+    font-weight:700;
+}
+
+/* 卡片介紹文字 */
+.card-body p{
+    color:#0B3A66;
+    line-height:1.8;
+}
